@@ -30,8 +30,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'certificateelement_flexdate';
-$plugin->release = '1.8.0';
-$plugin->version = 2026112900;
+$plugin->release = '1.9.0';
+$plugin->version = 2026112901;
 $plugin->requires = 2024100700; // Moodle 4.5.
 $plugin->maturity = MATURITY_STABLE;
 $plugin->supported = [405, 503];

@@ -30,7 +30,7 @@
 $string['customformat'] = 'Custom format';
 $string['customformat_help'] = 'Enter a Moodle strftime-style pattern, for example <code>%d.%m.%Y</code> (18.08.2026), <code>%Y-%m-%d</code> (2026-08-18), or <code>%d. %B %Y</code> (18. August 2026). Use <code>%%</code> for a percent sign. HTML and unknown format directives are not accepted.';
 $string['dateformat'] = 'Date format';
-$string['dateformat_help'] = 'Choose the standard, language-aware date format used when format mode is set to Standard format.';
+$string['dateformat_help'] = 'Choose the standard, language-aware date format used when format mode is set to "Standard format".';
 $string['dateitem'] = 'Date item';
 $string['dateitem_help'] = 'Choose the certificate date that will be printed.';
 $string['errorcustomformatinvalid'] = 'Enter a valid strftime-style date format. Only supported percent directives and plain text are allowed.';
@@ -42,7 +42,7 @@ $string['formatlang'] = 'Date language';
 $string['formatlang_help'] = 'Optionally select an installed site language for this date only. This affects translated month and weekday names, and the language-aware standard date formats. Leave this as “Use certificate language” to keep the Certificate manager behaviour.';
 $string['formatlanginherit'] = 'Use certificate language';
 $string['formatmode'] = 'Format mode';
-$string['formatmode_help'] = 'Standard format uses the selected Moodle language format. Custom format uses the pattern entered below for this element only.';
+$string['formatmode_help'] = '"Standard format" uses the selected Moodle language format. "Custom format" uses the pattern entered below for this element only.';
 $string['formatmodecustom'] = 'Custom format';
 $string['formatmodestandard'] = 'Standard format';
 $string['issueddate'] = 'Issued date';
